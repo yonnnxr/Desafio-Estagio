@@ -1,0 +1,79 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-54.6155, -20.4697]
+      },
+      "properties": {
+        "nome": "Praça Central",
+        "tipo": "ponto_de_referencia",
+        "descricao": "Praça fictícia no centro da cidade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-54.6200, -20.4620]
+      },
+      "properties": {
+        "nome": "Estação de Tratamento Norte",
+        "tipo": "estacao",
+        "descricao": "Estação fictícia de tratamento de água"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-54.6050, -20.4800]
+      },
+      "properties": {
+        "nome": "Reservatório Sul",
+        "tipo": "reservatorio",
+        "descricao": "Reservatório fictício de distribuição"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-54.6300, -20.4650],
+            [-54.6250, -20.4650],
+            [-54.6250, -20.4700],
+            [-54.6300, -20.4700],
+            [-54.6300, -20.4650]
+          ]
+        ]
+      },
+      "properties": {
+        "nome": "Área de Cobertura Oeste",
+        "tipo": "area_cobertura",
+        "descricao": "Polígono fictício representando área de cobertura"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-54.6200, -20.4620],
+          [-54.6180, -20.4660],
+          [-54.6155, -20.4697],
+          [-54.6100, -20.4750],
+          [-54.6050, -20.4800]
+        ]
+      },
+      "properties": {
+        "nome": "Rede de Distribuição Principal",
+        "tipo": "rede_distribuicao",
+        "descricao": "Linha fictícia representando tubulação principal"
+      }
+    }
+  ]
+}
